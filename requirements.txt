@@ -1,0 +1,6 @@
+numpy
+pandas
+tqdm
+torch>=2.0
+transformers>=4.51
+sentence-transformers>=3.0
